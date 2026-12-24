@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agung Kuswanto | Engineer and product builder</title>
+<title>Agung Kuswanto | Engineer and solutions builder</title>
 <meta name="description" content="Agung Kuswanto: engineer and builder with 30 years in enterprise IT, from leading end-user computing and endpoint security at Bank Danamon to shipping SaaS products and AI features.">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -153,12 +153,12 @@ a{color:var(--slate)}
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const span=[["Early career","1994–1999",5,"#2e6f8e"],["NCS","1999–2004",5,"#3f86a8"],["Bank Danamon","2004–2017",13,"#121212"],["Online business","2017–2020",3,"#9c2a24"],["Product builder","2020–today",6.5,"#e3120b"]];
+const span=[["Early career","1994–1999",5,"#2e6f8e"],["NCS","1999–2004",5,"#3f86a8"],["Bank Danamon","2004–2017",13,"#121212"],["Online business","2017–2020",3,"#9c2a24"],["Solutions builder","2020–today",6.5,"#e3120b"]];
 const tot=span.reduce((a,s)=>a+s[2],0);
 document.getElementById('tl').innerHTML=span.map(s=>`<div style="width:${(s[2]/tot*100).toFixed(2)}%;background:${s[3]}"><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('');
 
 const jobs=[
- {w:"2020 – today",t:"Independent software engineer and product builder",o:"Self-employed",b:["Build and run SaaS products end to end: data model, application code, cloud deployment and user support.","Maintain and extend a Laravel and AWS practice-management platform used by a consulting firm.","Launched Listingan.id, a property marketplace now piloting with its first client.","Add LLM features to products, including retrieval-augmented chat built on Claude."]},
+ {w:"2020 – today",t:"Independent engineer: SaaS products and AI solutions",o:"Self-employed",b:["Build and run SaaS products end to end: data model, application code, cloud deployment and user support.","Maintain and extend a Laravel and AWS practice-management platform used by a consulting firm.","Launched Listingan.id, a property marketplace now piloting with its first client.","Add LLM features to products, including retrieval-augmented chat built on Claude."]},
  {w:"2017 – 2020",t:"Founder, online business",o:"Self-employed",b:["Managed a paid-ads budget of about IDR 60 million per month across Facebook Ads and Google Ads.","Ran campaigns end to end: targeting, creative testing, conversion tracking and daily budget decisions."]},
  {w:"2004 – 2017",t:"Head of IT Desktop Management (End-User Computing and Office Automation)",o:"PT Bank Danamon Indonesia Tbk",b:["Led a team of about 20 responsible for the bank's end-user computing estate of tens of thousands of PCs.","Owned endpoint security across the desktop estate, keeping devices protected and compliant in a regulated banking environment.","Drove office automation initiatives that moved everyday staff workflows onto standardized digital tools.","Ran bank-wide rollouts and platform migrations with minimal disruption to branch operations.","Standardized desktop builds and configurations across the organization, improving supportability and control.","Delivered cost savings through standardization and better management of the hardware and software estate."]},
  {w:"1999 – 2004",t:"Senior Consultant",o:"National Computer Systems (NCS)",b:["Delivered collaboration software solutions, mainly for government clients.","Worked from requirements through implementation and handover with client stakeholders."]},
