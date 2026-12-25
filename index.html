@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agung Kuswanto | Engineer and solutions builder</title>
-<meta name="description" content="Agung Kuswanto: engineer and builder with 30 years in enterprise IT, from leading end-user computing and endpoint security at Bank Danamon to shipping SaaS products and AI features.">
+<meta name="description" content="Agung Kuswanto: enterprise IT and software engineering, 30 years. End-user computing, endpoint security and office automation in banking; SaaS and AI solutions today.">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&display=swap">
@@ -47,7 +47,7 @@ a{color:var(--slate)}
  <div class="wrap">
   <span class="tab">Resume</span>
   <h1>Agung Kuswanto</h1>
-  <p class="lede">Engineer and builder with 30 years in enterprise IT. For 13 years I led end-user computing and endpoint security for one of Indonesia's largest banks; today I ship SaaS products and AI features end to end.</p>
+  <p class="lede">Enterprise IT and software engineering, 30 years. End-user computing, endpoint security and office automation in banking; SaaS and AI solutions today.</p>
   <div class="meta"><span>Jakarta, Indonesia · UTC+7</span><span>Open to remote, contract and fractional roles</span></div>
   <a class="btn" href="https://www.linkedin.com/in/agung-kuswanto-8934142">View LinkedIn profile</a>
   <div class="tl" aria-label="Career timeline 1994 to today">
@@ -65,11 +65,11 @@ a{color:var(--slate)}
 </style>
 <section class="band story">
  <div class="wrap">
-  <h2>Enterprise discipline, builder speed</h2>
+  <h2>Profile</h2>
   <div>
-   <p>I studied Computer Science at Universitas Indonesia and spent my first two decades in enterprise IT: as a consultant delivering collaboration software to government clients, then for 13 years as head of IT desktop management at Bank Danamon, where my team ran end-user computing, endpoint security and office automation for tens of thousands of PCs in a regulated banking environment.</p>
-   <p>After leaving the bank in 2017 I ran my own online business, learning first-hand how to acquire customers with Facebook and Google Ads and how to judge spend against results. Since 2020 I have focused on building and running software myself. I design databases, write the code, deploy it and support the people who use it. I build with AI coding agents every day: I set the architecture, review every change, and own what ships. I also build LLM features such as retrieval-augmented chat into real products.</p>
-   <p>The combination is what clients get: someone who understands how large, regulated organizations actually operate, knows what it takes to win customers online, and can still build the thing.</p>
+   <p>Computer Science, Universitas Indonesia. Two decades in enterprise IT: consulting on collaboration software for government clients, then 13 years leading end-user computing at Bank Danamon, covering endpoint security and office automation for tens of thousands of PCs in a regulated banking environment.</p>
+   <p>2017 to 2020: an independent online business, with hands-on management of paid acquisition on Facebook Ads and Google Ads. Since 2020: independent work on SaaS products and AI integration, from data model and application code to deployment and user support.</p>
+   <p>Software is built with AI coding agents under close architectural review: every change read, tested and owned before it ships.</p>
   </div>
  </div>
 </section>
@@ -122,7 +122,7 @@ a{color:var(--slate)}
    <div id="skillsList"></div>
   </div>
   <div>
-   <h2>How I can help</h2>
+   <h2>Areas of work</h2>
    <div id="svc"></div>
   </div>
  </div>
@@ -143,9 +143,9 @@ a{color:var(--slate)}
    <p>Computer Science, Universitas Indonesia, 1989 to 1994</p>
   </div>
   <div>
-   <h2>Let's talk</h2>
-   <p>The quickest way to reach me is on LinkedIn.</p>
-   <a class="btn" href="https://www.linkedin.com/in/agung-kuswanto-8934142">Message me on LinkedIn</a>
+   <h2>Contact</h2>
+   <p>Available for remote, contract and fractional engagements.</p>
+   <a class="btn" href="https://www.linkedin.com/in/agung-kuswanto-8934142">LinkedIn</a>
   </div>
  </div>
 </footer>
@@ -171,7 +171,7 @@ const cards=[
  {t:"Practice-management SaaS for a consulting firm",s:"In production, ongoing",p:"A professional-services firm needed to track jobs, staff time and billing in one system.",d:"Job and client records, timesheets split into chargeable and non-chargeable hours, resource allocation, billing, project-manager approvals and automated approval emails.",k:"Laravel · PHP · MySQL · AWS"},
  {t:"Contextual RAG chatbot",s:"In development",p:"A retrieval chatbot answered each question in isolation, so follow-up questions lost their meaning.",d:"Adding conversation history, query rewriting before retrieval and history-aware prompting so the bot can hold a real conversation over a document base.",k:"Claude (Haiku) · retrieval-augmented generation · vector search"}
 ];
-document.getElementById('cards').innerHTML=cards.map(c=>`<article class="card"><h3>${esc(c.t)}</h3><span class="status">${esc(c.s)}</span><dl><dt>Problem</dt><dd>${esc(c.p)}</dd><dt>What I built</dt><dd>${esc(c.d)}</dd></dl><div class="stackline">${esc(c.k)}</div></article>`).join('');
+document.getElementById('cards').innerHTML=cards.map(c=>`<article class="card"><h3>${esc(c.t)}</h3><span class="status">${esc(c.s)}</span><dl><dt>Problem</dt><dd>${esc(c.p)}</dd><dt>Solution</dt><dd>${esc(c.d)}</dd></dl><div class="stackline">${esc(c.k)}</div></article>`).join('');
 
 const skills=[
  ["Frontend","React, Next.js, TypeScript"],
@@ -185,9 +185,9 @@ const skills=[
 document.getElementById('skillsList').innerHTML=skills.map(s=>`<div class="sk"><b>${esc(s[0])}</b>${esc(s[1])}</div>`).join('');
 
 const svc=[
- ["AI features for existing products","Chat over your documents, smart search and workflow automation, added to the app you already run."],
- ["Fractional CTO or technical lead","Architecture, vendor and proposal review, and hands-on delivery for teams without a senior engineer."],
- ["SaaS build and rescue","New MVPs on Next.js and Supabase, or taking over and stabilizing an existing Laravel codebase."]
+ ["AI features for existing products","AI integration for existing applications: document Q&A, semantic search, workflow automation."],
+ ["Fractional CTO or technical lead","Architecture, vendor and proposal review, and hands-on delivery for teams without senior engineering leadership."],
+ ["SaaS build and rescue","New MVPs on Next.js and Supabase; takeover and stabilization of existing Laravel codebases."]
 ];
 document.getElementById('svc').innerHTML=svc.map(s=>`<div class="svc"><h3>${esc(s[0])}</h3><p class="mute">${esc(s[1])}</p></div>`).join('');
 }
